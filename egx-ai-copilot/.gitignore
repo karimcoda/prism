@@ -1,0 +1,8 @@
+.env
+.env.local
+apps/api/dist/
+apps/web/.next/
+apps/web/next-env.d.ts
+apps/web/AGENTS.md
+apps/web/CLAUDE.md
+apps/web/tsconfig.tsbuildinfo
